@@ -5,7 +5,7 @@
 
 <!-- 动态打字机标语 -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Software+Development+Student+@+Sheridan;Cloud-Native+%26+AI+Agent+Builder+(AWS+%7C+Bedrock);Turning+creative+ideas+into+clean,+modular+code+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=AI+Developer;Full-Stack+Developer;Turning+creative+ideas+into+clean,+modular+code+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 <!-- 社交与个人网站徽章 -->
@@ -43,8 +43,8 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📊 Most Used Languages
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cynthia1211&layout=compact&theme=default&hide_border=true" />
+  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cynthia1211&layout=compact&langs_count=6&card_width=800&theme=default&hide_border=true" alt="Most Used Languages" />
 </p>
