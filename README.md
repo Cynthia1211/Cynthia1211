@@ -1,6 +1,6 @@
 <!-- 顶部动态波浪 Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB347,100:FF7A18&height=180&section=header&text=Hi%20there,%20I'm%20Cynthia!%20👋&fontSize=40&fontAlignY=35&animation=twinkling" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=65B2B5&height=180&section=header&text=Hi%20there,%20I'm%20Cynthia!%20👋&fontSize=40&fontAlignY=35&animation=twinkling" />
 </p>
 
 <!-- 动态打字机标语 -->
@@ -46,5 +46,5 @@
 ### 📊 Most Used Languages
 
 <p align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cynthia1211&layout=compact&langs_count=6&card_width=800&theme=default&hide_border=true" alt="Most Used Languages" />
+  <img width="100%" src="./assets/languages.svg" alt="Most Used Languages" />
 </p>
